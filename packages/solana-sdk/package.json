@@ -99,9 +99,9 @@
   ],
   "dependencies": {
     "@tuwaio/orbit-solana": "1.0.0-feat-payments-alpha.2.ec683c3",
-    "@tuwaio/pulsar-solana": "1.0.0-feat-payments-alpha.2.fec1c9b",
-    "@tuwaio/satellite-solana": "1.0.0-feat-payments-alpha.2.1c827de",
-    "@tuwaio/siwx-solana": "1.0.0-feat-payments-alpha.3.caeb0a9"
+    "@tuwaio/pulsar-solana": "1.0.0-feat-payments-alpha.3.3165994",
+    "@tuwaio/satellite-solana": "1.0.0-feat-payments-alpha.3.adcd575",
+    "@tuwaio/siwx-solana": "1.0.0-feat-payments-alpha.4.5e3174f"
   },
   "peerDependencies": {
     "@tuwaio/sdk": ">=0.7",
@@ -115,8 +115,8 @@
     "@solana/kit": ">=8.2"
   },
   "devDependencies": {
-    "@solana/kit": "^8.6.0",
-    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.2.1c827de",
+    "@solana/kit": "^8.7.0",
+    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.3.adcd575",
     "@tuwaio/sdk": "workspace:^",
     "@wallet-standard/app": "^1.1.1",
     "@wallet-standard/base": "^1.1.1",

@@ -101,9 +101,9 @@
   ],
   "dependencies": {
     "@tuwaio/orbit-evm": "1.0.0-feat-payments-alpha.2.ec683c3",
-    "@tuwaio/pulsar-evm": "1.0.0-feat-payments-alpha.2.fec1c9b",
-    "@tuwaio/satellite-evm": "1.0.0-feat-payments-alpha.2.1c827de",
-    "@tuwaio/siwx-evm": "1.0.0-feat-payments-alpha.3.caeb0a9"
+    "@tuwaio/pulsar-evm": "1.0.0-feat-payments-alpha.3.3165994",
+    "@tuwaio/satellite-evm": "1.0.0-feat-payments-alpha.3.adcd575",
+    "@tuwaio/siwx-evm": "1.0.0-feat-payments-alpha.4.5e3174f"
   },
   "peerDependencies": {
     "@tuwaio/satellite-core": ">=0.7",
@@ -112,11 +112,11 @@
     "viem": "2.x.x"
   },
   "devDependencies": {
-    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.2.1c827de",
+    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.3.adcd575",
     "@tuwaio/sdk": "workspace:^",
-    "@wagmi/core": "^3.6.9",
+    "@wagmi/core": "^3.6.10",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
-    "viem": "^2.58.0"
+    "viem": "^2.58.14"
   }
 }
