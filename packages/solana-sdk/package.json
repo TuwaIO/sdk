@@ -6,11 +6,23 @@
   "license": "Apache-2.0",
   "description": "L9 Solana add-on of the TUWA SDK: re-exports the Solana packages of Orbit Utils, SIWX, Satellite Connect, Pulsar and Nova Connect under subpaths.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "./dist/nova-connect.js",
+    "./dist/nova-connect.cjs"
+  ],
   "exports": {
     "./orbit": {
       "types": "./dist/orbit.d.ts",
       "import": "./dist/orbit.js",
       "require": "./dist/orbit.cjs"
+    },
+    "./orbit/signer": {
+      "types": "./dist/orbit-signer.d.ts",
+      "import": "./dist/orbit-signer.js",
+      "require": "./dist/orbit-signer.cjs"
     },
     "./pulsar": {
       "types": "./dist/pulsar.d.ts",
@@ -21,6 +33,11 @@
       "types": "./dist/satellite.d.ts",
       "import": "./dist/satellite.js",
       "require": "./dist/satellite.cjs"
+    },
+    "./satellite/react": {
+      "types": "./dist/satellite-react.d.ts",
+      "import": "./dist/satellite-react.js",
+      "require": "./dist/satellite-react.cjs"
     },
     "./nova-connect": {
       "types": "./dist/nova-connect.d.ts",

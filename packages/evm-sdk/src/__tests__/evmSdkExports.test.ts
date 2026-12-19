@@ -1,6 +1,8 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 import * as sdkNovaConnect from '@tuwaio/sdk/nova-connect/evm';
+import * as sdkSatelliteReact from '@tuwaio/sdk/satellite/react/evm';
 import { describe, expect, it } from 'vitest';
 
 import * as novaConnect from '../nova-connect.js';
@@ -8,6 +10,7 @@ import * as orbit from '../orbit.js';
 import * as pulsar from '../pulsar.js';
 import * as pulsarSafe from '../pulsar-safe.js';
 import * as satellite from '../satellite.js';
+import * as satelliteReact from '../satellite-react.js';
 import * as siwx from '../siwx.js';
 
 describe('EVM SDK Re-Exports', () => {
@@ -48,12 +51,29 @@ describe('EVM SDK Re-Exports', () => {
     expect((registry as Map<string, unknown>).has('evm')).toBe(true);
   });
 
-  it('does not mark the package side-effect free, so bundlers keep the registration', () => {
-    const pkg = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')) as Record<
-      string,
-      unknown
-    >;
+  it('re-exports the headless Satellite React EVM watcher through @tuwaio/sdk', () => {
+    expect(typeof satelliteReact.EVMConnectorsWatcher).toBe('function');
+    expect(satelliteReact.EVMConnectorsWatcher).toBe(sdkSatelliteReact.EVMConnectorsWatcher);
+  });
+
+  it('keeps sideEffects for Nova Connect registration, resolves every export, and declares Node engines', () => {
+    const pkgRoot = join(__dirname, '../..');
+    const pkg = JSON.parse(readFileSync(join(pkgRoot, 'package.json'), 'utf8')) as {
+      exports: Record<string, string | Record<string, string>>;
+      sideEffects?: boolean | string[];
+      engines?: { node?: string };
+    };
+
     expect(pkg.sideEffects).not.toBe(false);
+    expect(pkg.sideEffects).toEqual(expect.arrayContaining(['./dist/nova-connect.js', './dist/nova-connect.cjs']));
+    expect(pkg.exports).toHaveProperty('./satellite/react');
+    for (const [subpath, target] of Object.entries(pkg.exports)) {
+      const files = typeof target === 'string' ? [target] : Object.values(target);
+      for (const file of files) {
+        expect(existsSync(join(pkgRoot, file)), `${subpath} -> ${file}`).toBe(true);
+      }
+    }
+    expect(pkg.engines?.node).toBe('>=22');
   });
 
   it('re-exports Nova Connect EVM components', () => {

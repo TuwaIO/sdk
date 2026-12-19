@@ -5,6 +5,9 @@
   "author": "Oleksandr Tkach",
   "license": "Apache-2.0",
   "packageManager": "pnpm@12.15.0",
+  "engines": {
+    "node": ">=22"
+  },
   "description": "Monorepo for the TUWA SDK: @tuwaio/sdk (L8) and its EVM and Solana add-ons (L9), which re-export the TUWA projects for React apps.",
   "scripts": {
     "build": "pnpm --filter \"./packages/**\" build",
