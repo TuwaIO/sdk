@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
@@ -11,6 +11,8 @@ import * as novaCore from '../nova-core.js';
 import * as novaCoreHeroicons from '../nova-core-heroicons.js';
 import * as novaCoreUtils from '../nova-core-utils.js';
 import * as novaIcons from '../nova-icons.js';
+import * as novaIcons16Solid from '../nova-icons-16-solid.js';
+import * as novaIcons20Solid from '../nova-icons-20-solid.js';
 import * as novaIconsBrands from '../nova-icons-brands.js';
 import * as novaIconsOutline from '../nova-icons-outline.js';
 import * as novaIconsSolid from '../nova-icons-solid.js';
@@ -22,6 +24,8 @@ import * as orbit from '../orbit.js';
 import * as pulsar from '../pulsar.js';
 import * as satellite from '../satellite.js';
 import * as satelliteReact from '../satellite-react.js';
+import * as satelliteReactEvm from '../satellite-react-evm.js';
+import * as satelliteReactSolana from '../satellite-react-solana.js';
 import * as siwxReact from '../siwx.js';
 import * as siwxCore from '../siwx-core.js';
 import * as siwxServer from '../siwx-server.js';
@@ -134,10 +138,54 @@ describe('Unified SDK Re-Exports', () => {
   it('exports the pixel icons of nova-icons under the paths of Heroicons', () => {
     expect(typeof novaIconsOutline.XMarkIcon).toBe('function');
     expect(typeof novaIconsSolid.CheckCircleIcon).toBe('function');
+    expect(typeof novaIcons20Solid.CheckCircleIcon).toBe('function');
+    expect(typeof novaIcons16Solid.CheckCircleIcon).toBe('function');
     expect(typeof novaIconsTuwa.TransactionsIcon).toBe('function');
     expect(typeof novaIconsBrands.GitHubIcon).toBe('function');
     expect(typeof novaIcons.pixelFlight).toBe('function');
     expect(novaIcons.XMarkIcon).toBe(novaIconsOutline.XMarkIcon);
+  });
+
+  it('re-exports the headless EVM and Solana watchers of satellite-react', () => {
+    expect(typeof satelliteReactEvm.EVMConnectorsWatcher).toBe('function');
+    expect(typeof satelliteReactSolana.SolanaConnectorsWatcher).toBe('function');
+  });
+
+  it('declares every subpath export with built files, sideEffects preserving CSS and registrations, and Node engines', () => {
+    const pkgRoot = join(__dirname, '../..');
+    const pkg = JSON.parse(readFileSync(join(pkgRoot, 'package.json'), 'utf8')) as {
+      exports: Record<string, string | Record<string, string>>;
+      sideEffects?: boolean | string[];
+      engines?: { node?: string };
+    };
+
+    expect(pkg.exports).toHaveProperty('./nova-icons/20/solid');
+    expect(pkg.exports).toHaveProperty('./nova-icons/16/solid');
+    expect(pkg.exports).toHaveProperty('./nova-icons/motion.css');
+    expect(pkg.exports).toHaveProperty('./satellite/react/evm');
+    expect(pkg.exports).toHaveProperty('./satellite/react/solana');
+
+    for (const [subpath, target] of Object.entries(pkg.exports)) {
+      const files = typeof target === 'string' ? [target] : Object.values(target);
+      for (const file of files) {
+        expect(existsSync(join(pkgRoot, file)), `${subpath} -> ${file}`).toBe(true);
+      }
+    }
+
+    const motionCss = readFileSync(join(pkgRoot, 'dist/nova-icons/motion.css'), 'utf8');
+    expect(motionCss).toContain('@keyframes nova-icon-fly');
+
+    expect(Array.isArray(pkg.sideEffects)).toBe(true);
+    expect(pkg.sideEffects).toEqual(
+      expect.arrayContaining([
+        '*.css',
+        './dist/nova-connect-evm.js',
+        './dist/nova-connect-evm.cjs',
+        './dist/nova-connect-solana.js',
+        './dist/nova-connect-solana.cjs',
+      ]),
+    );
+    expect(pkg.engines?.node).toBe('>=22');
   });
 
   // The classic look of Nova (Heroicons) is one import away and needs @heroicons/react, which an app installs only for it

@@ -10,6 +10,7 @@ export default defineConfig([
       './src/pulsar.ts',
       './src/pulsar-safe.ts',
       './src/satellite.ts',
+      './src/satellite-react.ts',
       './src/nova-connect.ts',
       './src/siwx.ts',
     ],

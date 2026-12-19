@@ -23,7 +23,8 @@ Peer dependencies: `@tuwaio/sdk` (>=0.6, the same release line), `@wagmi/core` (
 | Import path                    | Re-exports                                                                | Reference                                                                                 |
 | ------------------------------ | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | `@tuwaio/evm-sdk/orbit`        | `@tuwaio/orbit-evm`                                                       | [orbit.docs.tuwa.io](https://orbit.docs.tuwa.io/packages/orbit-evm)                       |
-| `@tuwaio/evm-sdk/satellite`    | `@tuwaio/satellite-evm`                                                   | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-evm)           |
+| `@tuwaio/evm-sdk/satellite`       | `@tuwaio/satellite-evm`                                                   | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-evm)           |
+| `@tuwaio/evm-sdk/satellite/react` | `@tuwaio/satellite-react/evm` (headless watcher, through `@tuwaio/sdk`)   | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-react/evm)     |
 | `@tuwaio/evm-sdk/pulsar`       | `@tuwaio/pulsar-evm`                                                      | [pulsar.docs.tuwa.io](https://pulsar.docs.tuwa.io/packages/pulsar-evm)                    |
 | `@tuwaio/evm-sdk/pulsar-safe`  | `@tuwaio/pulsar-evm/safe` (the Safe tracker alone; does not import wagmi) | [pulsar.docs.tuwa.io](https://pulsar.docs.tuwa.io/packages/pulsar-evm)                    |
 | `@tuwaio/evm-sdk/siwx`         | `@tuwaio/siwx-evm`                                                        | [siwx.docs.tuwa.io](https://siwx.docs.tuwa.io/packages/siwx-evm)                          |

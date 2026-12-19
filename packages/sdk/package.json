@@ -6,6 +6,16 @@
   "license": "Apache-2.0",
   "description": "L8 core of the TUWA SDK: one package for React apps that re-exports Orbit Utils, SIWX, Satellite Connect, Pulsar and Nova UI Kit under subpaths, with their stylesheets. Add @tuwaio/evm-sdk or @tuwaio/solana-sdk for the network.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "*.css",
+    "./dist/nova-connect-evm.js",
+    "./dist/nova-connect-evm.cjs",
+    "./dist/nova-connect-solana.js",
+    "./dist/nova-connect-solana.cjs"
+  ],
   "exports": {
     "./pulsar": {
       "types": "./dist/pulsar.d.ts",
@@ -21,6 +31,16 @@
       "types": "./dist/satellite-react.d.ts",
       "import": "./dist/satellite-react.js",
       "require": "./dist/satellite-react.cjs"
+    },
+    "./satellite/react/evm": {
+      "types": "./dist/satellite-react-evm.d.ts",
+      "import": "./dist/satellite-react-evm.js",
+      "require": "./dist/satellite-react-evm.cjs"
+    },
+    "./satellite/react/solana": {
+      "types": "./dist/satellite-react-solana.d.ts",
+      "import": "./dist/satellite-react-solana.js",
+      "require": "./dist/satellite-react-solana.cjs"
     },
     "./nova-connect": {
       "types": "./dist/nova-connect.d.ts",
@@ -102,6 +122,17 @@
       "import": "./dist/nova-icons-solid.js",
       "require": "./dist/nova-icons-solid.cjs"
     },
+    "./nova-icons/20/solid": {
+      "types": "./dist/nova-icons-20-solid.d.ts",
+      "import": "./dist/nova-icons-20-solid.js",
+      "require": "./dist/nova-icons-20-solid.cjs"
+    },
+    "./nova-icons/16/solid": {
+      "types": "./dist/nova-icons-16-solid.d.ts",
+      "import": "./dist/nova-icons-16-solid.js",
+      "require": "./dist/nova-icons-16-solid.cjs"
+    },
+    "./nova-icons/motion.css": "./dist/nova-icons/motion.css",
     "./nova-icons/tuwa": {
       "types": "./dist/nova-icons-tuwa.d.ts",
       "import": "./dist/nova-icons-tuwa.js",
