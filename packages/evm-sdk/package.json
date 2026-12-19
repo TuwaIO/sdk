@@ -102,7 +102,7 @@
   "dependencies": {
     "@tuwaio/orbit-evm": "1.0.0-feat-payments-alpha.2.ec683c3",
     "@tuwaio/pulsar-evm": "1.0.0-feat-payments-alpha.3.3165994",
-    "@tuwaio/satellite-evm": "1.0.0-feat-payments-alpha.3.adcd575",
+    "@tuwaio/satellite-evm": "1.0.0-feat-payments-alpha.4.e8bd2b4",
     "@tuwaio/siwx-evm": "1.0.0-feat-payments-alpha.4.5e3174f"
   },
   "peerDependencies": {
@@ -112,7 +112,7 @@
     "viem": "2.x.x"
   },
   "devDependencies": {
-    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.3.adcd575",
+    "@tuwaio/satellite-core": "1.0.0-feat-payments-alpha.4.e8bd2b4",
     "@tuwaio/sdk": "workspace:^",
     "@wagmi/core": "^3.6.10",
     "tsup": "^9.0.0",
