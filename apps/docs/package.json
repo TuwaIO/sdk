@@ -14,7 +14,7 @@
     "postbuild": "tuwa-docs-search-index --force-language en"
   },
   "dependencies": {
-    "@tuwaio/docs-ui": "1.0.0-feat-payments-alpha.9.90813e3",
+    "@tuwaio/docs-ui": "1.0.0-feat-payments-alpha.19.d2b9783",
     "next": "16.5.3",
     "next-themes": "^0.4.6",
     "nextjs-toploader": "^3.9.17",
