@@ -67,7 +67,7 @@ export function Providers({ children }: { children: ReactNode }) {
 }
 ```
 
-The public `api.*.solana.com` endpoints are rate-limited; pass your own RPC URLs in production. The complete app, with EVM, Nova Transactions, SIWX and Quasar, is the **[Full-Stack React guide](https://docs.tuwa.io/guides/full-stack-react)**.
+The public `api.*.solana.com` endpoints are rate-limited; pass your own RPC URLs in production. The complete app, with EVM, Nova Transactions, SIWX and TUWA Quasar, is the **[Full-Stack React guide](https://docs.tuwa.io/guides/full-stack-react)**.
 
 ---
 
