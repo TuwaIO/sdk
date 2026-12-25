@@ -17,13 +17,13 @@ The **TUWA SDK** is the shortest way to use TUWA in a React app. `@tuwaio/sdk` r
 
 TUWA is built in stages. Each stage builds on the ones below it:
 
-| Stage                          | Projects                                                                                                                     | Role                                                    |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| **1 — Core Auth & Primitives** | [SIWX](https://siwx.docs.tuwa.io/), [Orbit Utils](https://orbit.docs.tuwa.io/)                                               | CAIP-122 authentication and multi-chain primitives      |
-| **2 — State & Connection**     | [Satellite Connect](https://satellite.docs.tuwa.io/), [Pulsar](https://pulsar.docs.tuwa.io/)                                 | Wallet connection state and transaction tracking        |
-| **3 — Backend & Sync**         | [Quasar](https://docs.tuwa.io/quasar) (Cloud or self-hosted Community), with [Quasar Client](https://payments.docs.tuwa.io/) | Server-side transaction tracking, history and webhooks  |
-| **4 — User Interface**         | [Nova UI Kit](https://stories.tuwa.io/)                                                                                      | React design system and components                      |
-| **5 — SDK Integration**        | **`@tuwaio/sdk`**, **`@tuwaio/evm-sdk`**, **`@tuwaio/solana-sdk`**                                                           | The client packages of stages 1, 2 and 4 in one install |
+| Stage                          | Projects                                                                                                                          | Role                                                    |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| **1 — Core Auth & Primitives** | [SIWX](https://siwx.docs.tuwa.io/), [Orbit Utils](https://orbit.docs.tuwa.io/)                                                    | CAIP-122 authentication and multi-chain primitives      |
+| **2 — State & Connection**     | [Satellite Connect](https://satellite.docs.tuwa.io/), [Pulsar](https://pulsar.docs.tuwa.io/)                                      | Wallet connection state and transaction tracking        |
+| **3 — Backend & Sync**         | [TUWA Quasar](https://docs.tuwa.io/quasar) (Cloud or self-hosted Community), with [Quasar Client](https://payments.docs.tuwa.io/) | Server-side transaction tracking, history and webhooks  |
+| **4 — User Interface**         | [Nova UI Kit](https://stories.tuwa.io/)                                                                                           | React design system and components                      |
+| **5 — SDK Integration**        | **`@tuwaio/sdk`**, **`@tuwaio/evm-sdk`**, **`@tuwaio/solana-sdk`**                                                                | The client packages of stages 1, 2 and 4 in one install |
 
 The Stage 5 packages add no logic of their own: every subpath is one entry point of a TUWA package, and its reference is on the site of that project. The SDK decides which versions of the TUWA packages work together and gives them one import path each.
 

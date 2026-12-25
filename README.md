@@ -5,7 +5,7 @@
 
 <img src="https://tuwa.io/brand/sdk.png" alt="TUWA SDK" width="400" style="border-radius: 10px; text-align: center; margin-bottom: 20px; margin-top: 20px; margin-left: auto; margin-right: auto; display: block;" />
 
-The **TUWA SDK** is the shortest way to use TUWA in a React app. `@tuwaio/sdk` re-exports the client packages of Orbit Utils, Pulsar, Satellite Connect, SIWX and Nova UI Kit under subpaths, and its add-ons `@tuwaio/evm-sdk` and `@tuwaio/solana-sdk` add the chains your app uses. Payments are a module of their own on top of it, [`@tuwaio/payments-sdk`](https://payments.docs.tuwa.io/?path=/docs/packages-payments-sdk-overview--docs), in [Quasar Client](https://github.com/TuwaIO/quasar-client).
+The **TUWA SDK** is the shortest way to use TUWA in a React app. `@tuwaio/sdk` re-exports the client packages of Orbit Utils, Pulsar, Satellite Connect, SIWX and Nova UI Kit under subpaths, and its add-ons `@tuwaio/evm-sdk` and `@tuwaio/solana-sdk` add the chains your app uses. Payments are a module of their own on top of it, [`@tuwaio/payments-sdk`](https://payments.docs.tuwa.io/?path=/docs/packages-payments-sdk-overview--docs), in [TUWA Quasar Client](https://github.com/TuwaIO/quasar-client).
 
 📖 **Documentation:** [sdk.docs.tuwa.io](https://sdk.docs.tuwa.io)
 
