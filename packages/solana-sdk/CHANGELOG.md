@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/TuwaIO/sdk/compare/solana-sdk-v0.7.2...solana-sdk-v0.7.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **solana-sdk:** the TUWA peers of a 0.x version are 0.x versions, so an app that npm installs without a lock file keeps one copy of each
+
 ## [0.7.2](https://github.com/TuwaIO/sdk/compare/solana-sdk-v0.7.1...solana-sdk-v0.7.2) (2026-11-17)
 
 

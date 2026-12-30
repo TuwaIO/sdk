@@ -1,5 +1,5 @@
 {
   "packages/sdk": "0.9.5",
-  "packages/evm-sdk": "0.8.2",
-  "packages/solana-sdk": "0.7.2"
+  "packages/evm-sdk": "0.8.3",
+  "packages/solana-sdk": "0.7.3"
 }

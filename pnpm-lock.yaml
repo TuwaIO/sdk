@@ -285,15 +285,24 @@ importers:
 
   packages/evm-sdk:
     dependencies:
+      '@tuwaio/orbit-core':
+        specifier: '>=0.6 <1'
+        version: 0.6.2
       '@tuwaio/orbit-evm':
         specifier: ^0.4.3
         version: 0.4.3(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7))
+      '@tuwaio/pulsar-core':
+        specifier: '>=0.12 <1'
+        version: 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
       '@tuwaio/pulsar-evm':
         specifier: ^0.13.4
         version: 0.13.4(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(dayjs@1.11.23)(viem@2.58.0(typescript@6.0.3)(zod@4.6.7))
       '@tuwaio/satellite-evm':
         specifier: ^0.11.2
         version: 0.11.2(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-evm@0.4.3(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7))
+      '@tuwaio/siwx-core':
+        specifier: '>=0.7 <1'
+        version: 0.7.3(@tuwaio/orbit-core@0.6.2)
       '@tuwaio/siwx-evm':
         specifier: ^0.5.5
         version: 0.5.5(@tuwaio/orbit-core@0.6.2)(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wagmi/core@3.6.9(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(typescript@6.0.3)(use-sync-external-store@1.7.0(react@19.3.1))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7)))(viem@2.58.0(typescript@6.0.3)(zod@4.6.7))
@@ -434,15 +443,24 @@ importers:
 
   packages/solana-sdk:
     dependencies:
+      '@tuwaio/orbit-core':
+        specifier: '>=0.6 <1'
+        version: 0.6.2
       '@tuwaio/orbit-solana':
         specifier: ^0.7.4
         version: 0.7.4(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1)
+      '@tuwaio/pulsar-core':
+        specifier: '>=0.12 <1'
+        version: 0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
       '@tuwaio/pulsar-solana':
         specifier: ^0.11.3
         version: 0.11.3(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/pulsar-core@0.12.5(@tuwaio/orbit-core@0.6.2)(dayjs@1.11.23)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(dayjs@1.11.23)
       '@tuwaio/satellite-solana':
         specifier: ^0.11.4
         version: 0.11.4(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@0.12.1(@tuwaio/orbit-core@0.6.2)(immer@11.2.10)(zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
+      '@tuwaio/siwx-core':
+        specifier: '>=0.7 <1'
+        version: 0.7.3(@tuwaio/orbit-core@0.6.2)
       '@tuwaio/siwx-solana':
         specifier: ^0.7.3
         version: 0.7.3(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@tuwaio/orbit-solana@0.7.4(@solana/kit@8.6.0(typescript@6.0.3))(@tuwaio/orbit-core@0.6.2)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/siwx-core@0.7.3(@tuwaio/orbit-core@0.6.2))(@wallet-standard/base@1.1.1)

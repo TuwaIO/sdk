@@ -1,6 +1,6 @@
 {
   "name": "@tuwaio/evm-sdk",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "private": false,
   "author": "Oleksandr Tkach",
   "license": "Apache-2.0",
@@ -94,8 +94,11 @@
     "@tuwaio/siwx-evm": "^0.5.5"
   },
   "peerDependencies": {
-    "@tuwaio/satellite-core": ">=0.7",
-    "@tuwaio/sdk": ">=0.7",
+    "@tuwaio/orbit-core": ">=0.6 <1",
+    "@tuwaio/pulsar-core": ">=0.12 <1",
+    "@tuwaio/satellite-core": ">=0.7 <1",
+    "@tuwaio/sdk": ">=0.7 <1",
+    "@tuwaio/siwx-core": ">=0.7 <1",
     "@wagmi/core": "3.x.x",
     "viem": "2.x.x"
   },
