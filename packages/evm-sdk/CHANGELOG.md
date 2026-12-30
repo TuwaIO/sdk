@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.1](https://github.com/TuwaIO/sdk/compare/evm-sdk-v0.9.0...evm-sdk-v0.9.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **evm-sdk:** the TUWA peers of a 0.x version are 0.x versions, so an app that npm installs without a lock file keeps one copy of each
+
 ## [0.9.0](https://github.com/TuwaIO/sdk/compare/evm-sdk-v0.8.2...evm-sdk-v0.9.0) (2026-11-26)
 
 

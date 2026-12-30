@@ -1,33 +1,26 @@
 name: Release Please & Publish
 
+# This branch publishes the patches of an older line of evm-sdk and solana-sdk: the line the SDK 0.10 takes
 on:
   push:
     branches:
-      - main
-
-permissions:
-  contents: write
-  pull-requests: write
-  issues: write
+      - release-0.9
 
 jobs:
-  release-please:
+  publish:
     runs-on: ubuntu-latest
-    outputs:
-      releases_created: ${{ steps.release.outputs.releases_created }}
-    steps:
-      - uses: googleapis/release-please-action@v4
-        id: release
-        with:
-          config-file: release-please-config.json
-          manifest-file: .release-please-manifest.json
-          include-component-in-tag: true
-
-  call-stable-publish:
-    needs: release-please
-    if: ${{ needs.release-please.outputs.releases_created == 'true' }}
     permissions:
+      contents: read
       id-token: write
-      contents: write
-    uses: TuwaIO/workflows/.github/workflows/reusable-stable-publish.yml@main
-    secrets: inherit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: 'https://registry.npmjs.org'
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm publish --filter "@tuwaio/evm-sdk" --filter "@tuwaio/solana-sdk" --tag latest --no-git-checks --access public --provenance
+        env:
+          NPM_CONFIG_PROVENANCE: true
