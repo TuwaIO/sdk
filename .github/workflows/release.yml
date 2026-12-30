@@ -1,6 +1,6 @@
 name: Release Please & Publish
 
-# This branch publishes the patches of an older line of evm-sdk and solana-sdk: the line the SDK 0.10 takes
+# This branch publishes the patches of an older line of evm-sdk and solana-sdk: the line the SDK 0.10 takes.
 on:
   push:
     branches:
@@ -21,6 +21,11 @@ jobs:
           registry-url: 'https://registry.npmjs.org'
           cache: 'pnpm'
       - run: pnpm install --frozen-lockfile
-      - run: pnpm publish --filter "@tuwaio/evm-sdk" --filter "@tuwaio/solana-sdk" --tag latest --no-git-checks --access public --provenance
+      # `latest` never goes back to this line: it takes the tag only while `latest` is a 0.x itself. An npm that does not
+      # answer counts as one that has moved on
+      - run: |
+          case "$(npm view @tuwaio/evm-sdk version)" in 0.*) TAG=latest ;; *) TAG=legacy ;; esac
+          echo "npm tag: $TAG"
+          pnpm publish --filter "@tuwaio/evm-sdk" --filter "@tuwaio/solana-sdk" --tag "$TAG" --no-git-checks --access public --provenance
         env:
           NPM_CONFIG_PROVENANCE: true
