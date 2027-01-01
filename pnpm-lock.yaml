@@ -320,16 +320,16 @@ importers:
         version: 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tuwaio/nova-connect':
         specifier: ^1.0.0
-        version: 1.0.0(ddb1e13601225fc40f63d23c43d662b7)
+        version: 1.0.0(7aa6a130b6c321a5aafc7d9e0d6279dd)
       '@tuwaio/nova-core':
-        specifier: ^1.0.0
-        version: 1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+        specifier: ^1.0.1
+        version: 1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
       '@tuwaio/nova-icons':
         specifier: ^1.0.0
         version: 1.0.0(react@19.3.1)
       '@tuwaio/nova-transactions':
         specifier: ^1.0.0
-        version: 1.0.0(@tuwaio/nova-core@1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 1.0.0(@tuwaio/nova-core@1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@tuwaio/orbit-core':
         specifier: ^1.0.0
         version: 1.0.0
@@ -2581,8 +2581,8 @@ packages:
       viem:
         optional: true
 
-  '@tuwaio/nova-core@1.0.0':
-    resolution: {integrity: sha512-gCM9FWfrCRRd7xiMRKbTJARVwobrVa+xF9zrigsQ2qT+UWVXQvvJ1DUeq2/cubwDxSwYniwzA0UDCVYDOmynIA==}
+  '@tuwaio/nova-core@1.0.1':
+    resolution: {integrity: sha512-q2SgmwKDGqra+6SV0n7FISTBlYmq04+X48AKbko7bMpwBMS0pzgVYL4FtoGr3ZsCLTjUsKVNYol/oLRZLTxtEw==}
     engines: {node: '>=22'}
     peerDependencies:
       '@heroicons/react': ^2.0.14
@@ -8181,11 +8181,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@tuwaio/nova-connect@1.0.0(ddb1e13601225fc40f63d23c43d662b7)':
+  '@tuwaio/nova-connect@1.0.0(7aa6a130b6c321a5aafc7d9e0d6279dd)':
     dependencies:
       '@radix-ui/react-select': 2.5.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tuwaio/nova-core': 1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
-      '@tuwaio/nova-transactions': 1.0.0(@tuwaio/nova-core@1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@tuwaio/nova-core': 1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-transactions': 1.0.0(@tuwaio/nova-core@1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@tuwaio/orbit-core': 1.0.0
       '@tuwaio/pulsar-core': 1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
       '@tuwaio/satellite-core': 1.0.0(@tuwaio/orbit-core@1.0.0)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
@@ -8202,7 +8202,7 @@ snapshots:
       '@tuwaio/satellite-solana': 1.0.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/orbit-solana@1.0.0(@solana/kit@8.7.0(typescript@6.0.3))(@tuwaio/orbit-core@1.0.0)(@wallet-standard/app@1.1.1)(@wallet-standard/ui-core@1.0.1)(@wallet-standard/ui-registry@1.1.1))(@tuwaio/satellite-core@1.0.0(@tuwaio/orbit-core@1.0.0)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(@wallet-standard/app@1.1.1)(@wallet-standard/base@1.1.1)(@wallet-standard/features@1.1.1)(@wallet-standard/ui-registry@1.1.1)(@wallet-standard/ui@1.0.3)
       viem: 2.58.14(typescript@6.0.3)(zod@4.6.7)
 
-  '@tuwaio/nova-core@1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)':
+  '@tuwaio/nova-core@1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)':
     dependencies:
       '@radix-ui/react-dialog': 1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tuwaio/nova-icons': 1.0.0(react@19.3.1)
@@ -8224,9 +8224,9 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@tuwaio/nova-transactions@1.0.0(@tuwaio/nova-core@1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@tuwaio/nova-transactions@1.0.0(@tuwaio/nova-core@1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3))(@tuwaio/orbit-core@1.0.0)(@tuwaio/pulsar-core@1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tuwaio/nova-core': 1.0.0(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
+      '@tuwaio/nova-core': 1.0.1(@heroicons/react@2.2.0(react@19.3.1))(@radix-ui/react-dialog@1.3.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tuwaio/orbit-core@1.0.0)(@web3icons/common@0.11.57)(@web3icons/react@4.1.28(react@19.3.1))(clsx@2.1.1)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.3)
       '@tuwaio/orbit-core': 1.0.0
       '@tuwaio/pulsar-core': 1.0.0(@tuwaio/orbit-core@1.0.0)(dayjs@1.11.23)(immer@11.2.15)(zustand@5.1.0(@types/react@19.3.4)(immer@11.2.15)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
       framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
