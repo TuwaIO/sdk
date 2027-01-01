@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.0.0](https://github.com/TuwaIO/sdk/compare/solana-sdk-v0.8.0...solana-sdk-v1.0.0) (2027-01-01)
+
+
+### Features
+
+* **evm-sdk:** add the satellite/react entry point ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **sdk:** add the 16 and 20 pixel solid icons and motion.css of nova-icons ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **sdk:** add the satellite/react/evm and satellite/react/solana entry points ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **sdk:** re-export the stable 1.0 packages of Orbit, SIWX, Pulsar, Satellite and Nova ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **solana-sdk:** add the satellite/react and orbit/signer entry points ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+
+
+### Bug Fixes
+
+* a CommonJS project gets types of its own for every entry ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **sdk:** declare the files with side effects, so that bundlers can drop the rest ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+* **sdk:** set an upper bound for the @solana/kit peer ([8289efe](https://github.com/TuwaIO/sdk/commit/8289efe255adf3b8190bdce62c329d71bf947e80))
+
 ## [0.8.0](https://github.com/TuwaIO/sdk/compare/solana-sdk-v0.7.2...solana-sdk-v0.8.0) (2026-11-26)
 
 
