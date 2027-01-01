@@ -6,140 +6,321 @@
   "license": "Apache-2.0",
   "description": "L8 core of the TUWA SDK: one package for React apps that re-exports Orbit Utils, SIWX, Satellite Connect, Pulsar and Nova UI Kit under subpaths, with their stylesheets. Add @tuwaio/evm-sdk or @tuwaio/solana-sdk for the network.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "*.css",
+    "./dist/nova-connect-evm.js",
+    "./dist/nova-connect-evm.cjs",
+    "./dist/nova-connect-solana.js",
+    "./dist/nova-connect-solana.cjs"
+  ],
   "exports": {
     "./pulsar": {
-      "types": "./dist/pulsar.d.ts",
-      "import": "./dist/pulsar.js",
-      "require": "./dist/pulsar.cjs"
+      "import": {
+        "types": "./dist/pulsar.d.ts",
+        "default": "./dist/pulsar.js"
+      },
+      "require": {
+        "types": "./dist/pulsar.d.cts",
+        "default": "./dist/pulsar.cjs"
+      }
     },
     "./satellite": {
-      "types": "./dist/satellite.d.ts",
-      "import": "./dist/satellite.js",
-      "require": "./dist/satellite.cjs"
+      "import": {
+        "types": "./dist/satellite.d.ts",
+        "default": "./dist/satellite.js"
+      },
+      "require": {
+        "types": "./dist/satellite.d.cts",
+        "default": "./dist/satellite.cjs"
+      }
     },
     "./satellite/react": {
-      "types": "./dist/satellite-react.d.ts",
-      "import": "./dist/satellite-react.js",
-      "require": "./dist/satellite-react.cjs"
+      "import": {
+        "types": "./dist/satellite-react.d.ts",
+        "default": "./dist/satellite-react.js"
+      },
+      "require": {
+        "types": "./dist/satellite-react.d.cts",
+        "default": "./dist/satellite-react.cjs"
+      }
+    },
+    "./satellite/react/evm": {
+      "import": {
+        "types": "./dist/satellite-react-evm.d.ts",
+        "default": "./dist/satellite-react-evm.js"
+      },
+      "require": {
+        "types": "./dist/satellite-react-evm.d.cts",
+        "default": "./dist/satellite-react-evm.cjs"
+      }
+    },
+    "./satellite/react/solana": {
+      "import": {
+        "types": "./dist/satellite-react-solana.d.ts",
+        "default": "./dist/satellite-react-solana.js"
+      },
+      "require": {
+        "types": "./dist/satellite-react-solana.d.cts",
+        "default": "./dist/satellite-react-solana.cjs"
+      }
     },
     "./nova-connect": {
-      "types": "./dist/nova-connect.d.ts",
-      "import": "./dist/nova-connect.js",
-      "require": "./dist/nova-connect.cjs"
+      "import": {
+        "types": "./dist/nova-connect.d.ts",
+        "default": "./dist/nova-connect.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect.d.cts",
+        "default": "./dist/nova-connect.cjs"
+      }
     },
     "./nova-connect/satellite": {
-      "types": "./dist/nova-connect-satellite.d.ts",
-      "import": "./dist/nova-connect-satellite.js",
-      "require": "./dist/nova-connect-satellite.cjs"
+      "import": {
+        "types": "./dist/nova-connect-satellite.d.ts",
+        "default": "./dist/nova-connect-satellite.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-satellite.d.cts",
+        "default": "./dist/nova-connect-satellite.cjs"
+      }
     },
     "./nova-connect/components": {
-      "types": "./dist/nova-connect-components.d.ts",
-      "import": "./dist/nova-connect-components.js",
-      "require": "./dist/nova-connect-components.cjs"
+      "import": {
+        "types": "./dist/nova-connect-components.d.ts",
+        "default": "./dist/nova-connect-components.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-components.d.cts",
+        "default": "./dist/nova-connect-components.cjs"
+      }
     },
     "./nova-connect/hooks": {
-      "types": "./dist/nova-connect-hooks.d.ts",
-      "import": "./dist/nova-connect-hooks.js",
-      "require": "./dist/nova-connect-hooks.cjs"
+      "import": {
+        "types": "./dist/nova-connect-hooks.d.ts",
+        "default": "./dist/nova-connect-hooks.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-hooks.d.cts",
+        "default": "./dist/nova-connect-hooks.cjs"
+      }
     },
     "./nova-connect/i18n": {
-      "types": "./dist/nova-connect-i18n.d.ts",
-      "import": "./dist/nova-connect-i18n.js",
-      "require": "./dist/nova-connect-i18n.cjs"
+      "import": {
+        "types": "./dist/nova-connect-i18n.d.ts",
+        "default": "./dist/nova-connect-i18n.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-i18n.d.cts",
+        "default": "./dist/nova-connect-i18n.cjs"
+      }
     },
     "./nova-connect/evm": {
-      "types": "./dist/nova-connect-evm.d.ts",
-      "import": "./dist/nova-connect-evm.js",
-      "require": "./dist/nova-connect-evm.cjs"
+      "import": {
+        "types": "./dist/nova-connect-evm.d.ts",
+        "default": "./dist/nova-connect-evm.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-evm.d.cts",
+        "default": "./dist/nova-connect-evm.cjs"
+      }
     },
     "./nova-connect/solana": {
-      "types": "./dist/nova-connect-solana.d.ts",
-      "import": "./dist/nova-connect-solana.js",
-      "require": "./dist/nova-connect-solana.cjs"
+      "import": {
+        "types": "./dist/nova-connect-solana.d.ts",
+        "default": "./dist/nova-connect-solana.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect-solana.d.cts",
+        "default": "./dist/nova-connect-solana.cjs"
+      }
     },
     "./nova-transactions": {
-      "types": "./dist/nova-transactions.d.ts",
-      "import": "./dist/nova-transactions.js",
-      "require": "./dist/nova-transactions.cjs"
+      "import": {
+        "types": "./dist/nova-transactions.d.ts",
+        "default": "./dist/nova-transactions.js"
+      },
+      "require": {
+        "types": "./dist/nova-transactions.d.cts",
+        "default": "./dist/nova-transactions.cjs"
+      }
     },
     "./nova-transactions/providers": {
-      "types": "./dist/nova-transactions-providers.d.ts",
-      "import": "./dist/nova-transactions-providers.js",
-      "require": "./dist/nova-transactions-providers.cjs"
+      "import": {
+        "types": "./dist/nova-transactions-providers.d.ts",
+        "default": "./dist/nova-transactions-providers.js"
+      },
+      "require": {
+        "types": "./dist/nova-transactions-providers.d.cts",
+        "default": "./dist/nova-transactions-providers.cjs"
+      }
     },
     "./nova-transactions/i18n": {
-      "types": "./dist/nova-transactions-i18n.d.ts",
-      "import": "./dist/nova-transactions-i18n.js",
-      "require": "./dist/nova-transactions-i18n.cjs"
+      "import": {
+        "types": "./dist/nova-transactions-i18n.d.ts",
+        "default": "./dist/nova-transactions-i18n.js"
+      },
+      "require": {
+        "types": "./dist/nova-transactions-i18n.d.cts",
+        "default": "./dist/nova-transactions-i18n.cjs"
+      }
     },
     "./nova-core": {
-      "types": "./dist/nova-core.d.ts",
-      "import": "./dist/nova-core.js",
-      "require": "./dist/nova-core.cjs"
+      "import": {
+        "types": "./dist/nova-core.d.ts",
+        "default": "./dist/nova-core.js"
+      },
+      "require": {
+        "types": "./dist/nova-core.d.cts",
+        "default": "./dist/nova-core.cjs"
+      }
     },
     "./nova-core/utils": {
-      "types": "./dist/nova-core-utils.d.ts",
-      "import": "./dist/nova-core-utils.js",
-      "require": "./dist/nova-core-utils.cjs"
+      "import": {
+        "types": "./dist/nova-core-utils.d.ts",
+        "default": "./dist/nova-core-utils.js"
+      },
+      "require": {
+        "types": "./dist/nova-core-utils.d.cts",
+        "default": "./dist/nova-core-utils.cjs"
+      }
     },
     "./nova-core/heroicons": {
-      "types": "./dist/nova-core-heroicons.d.ts",
-      "import": "./dist/nova-core-heroicons.js",
-      "require": "./dist/nova-core-heroicons.cjs"
+      "import": {
+        "types": "./dist/nova-core-heroicons.d.ts",
+        "default": "./dist/nova-core-heroicons.js"
+      },
+      "require": {
+        "types": "./dist/nova-core-heroicons.d.cts",
+        "default": "./dist/nova-core-heroicons.cjs"
+      }
     },
     "./nova-icons": {
-      "types": "./dist/nova-icons.d.ts",
-      "import": "./dist/nova-icons.js",
-      "require": "./dist/nova-icons.cjs"
+      "import": {
+        "types": "./dist/nova-icons.d.ts",
+        "default": "./dist/nova-icons.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons.d.cts",
+        "default": "./dist/nova-icons.cjs"
+      }
     },
     "./nova-icons/24/outline": {
-      "types": "./dist/nova-icons-outline.d.ts",
-      "import": "./dist/nova-icons-outline.js",
-      "require": "./dist/nova-icons-outline.cjs"
+      "import": {
+        "types": "./dist/nova-icons-outline.d.ts",
+        "default": "./dist/nova-icons-outline.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-outline.d.cts",
+        "default": "./dist/nova-icons-outline.cjs"
+      }
     },
     "./nova-icons/24/solid": {
-      "types": "./dist/nova-icons-solid.d.ts",
-      "import": "./dist/nova-icons-solid.js",
-      "require": "./dist/nova-icons-solid.cjs"
+      "import": {
+        "types": "./dist/nova-icons-solid.d.ts",
+        "default": "./dist/nova-icons-solid.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-solid.d.cts",
+        "default": "./dist/nova-icons-solid.cjs"
+      }
     },
+    "./nova-icons/20/solid": {
+      "import": {
+        "types": "./dist/nova-icons-20-solid.d.ts",
+        "default": "./dist/nova-icons-20-solid.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-20-solid.d.cts",
+        "default": "./dist/nova-icons-20-solid.cjs"
+      }
+    },
+    "./nova-icons/16/solid": {
+      "import": {
+        "types": "./dist/nova-icons-16-solid.d.ts",
+        "default": "./dist/nova-icons-16-solid.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-16-solid.d.cts",
+        "default": "./dist/nova-icons-16-solid.cjs"
+      }
+    },
+    "./nova-icons/motion.css": "./dist/nova-icons/motion.css",
     "./nova-icons/tuwa": {
-      "types": "./dist/nova-icons-tuwa.d.ts",
-      "import": "./dist/nova-icons-tuwa.js",
-      "require": "./dist/nova-icons-tuwa.cjs"
+      "import": {
+        "types": "./dist/nova-icons-tuwa.d.ts",
+        "default": "./dist/nova-icons-tuwa.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-tuwa.d.cts",
+        "default": "./dist/nova-icons-tuwa.cjs"
+      }
     },
     "./nova-icons/brands": {
-      "types": "./dist/nova-icons-brands.d.ts",
-      "import": "./dist/nova-icons-brands.js",
-      "require": "./dist/nova-icons-brands.cjs"
+      "import": {
+        "types": "./dist/nova-icons-brands.d.ts",
+        "default": "./dist/nova-icons-brands.js"
+      },
+      "require": {
+        "types": "./dist/nova-icons-brands.d.cts",
+        "default": "./dist/nova-icons-brands.cjs"
+      }
     },
     "./orbit": {
-      "types": "./dist/orbit.d.ts",
-      "import": "./dist/orbit.js",
-      "require": "./dist/orbit.cjs"
+      "import": {
+        "types": "./dist/orbit.d.ts",
+        "default": "./dist/orbit.js"
+      },
+      "require": {
+        "types": "./dist/orbit.d.cts",
+        "default": "./dist/orbit.cjs"
+      }
     },
     "./styles/nova-core.css": "./dist/styles/nova-core.css",
     "./styles/nova-transactions.css": "./dist/styles/nova-transactions.css",
     "./styles/nova-connect.css": "./dist/styles/nova-connect.css",
     "./styles/all.css": "./dist/styles/all.css",
     "./siwx": {
-      "types": "./dist/siwx.d.ts",
-      "import": "./dist/siwx.js",
-      "require": "./dist/siwx.cjs"
+      "import": {
+        "types": "./dist/siwx.d.ts",
+        "default": "./dist/siwx.js"
+      },
+      "require": {
+        "types": "./dist/siwx.d.cts",
+        "default": "./dist/siwx.cjs"
+      }
     },
     "./siwx/core": {
-      "types": "./dist/siwx-core.d.ts",
-      "import": "./dist/siwx-core.js",
-      "require": "./dist/siwx-core.cjs"
+      "import": {
+        "types": "./dist/siwx-core.d.ts",
+        "default": "./dist/siwx-core.js"
+      },
+      "require": {
+        "types": "./dist/siwx-core.d.cts",
+        "default": "./dist/siwx-core.cjs"
+      }
     },
     "./siwx/server": {
-      "types": "./dist/siwx-server.d.ts",
-      "import": "./dist/siwx-server.js",
-      "require": "./dist/siwx-server.cjs"
+      "import": {
+        "types": "./dist/siwx-server.d.ts",
+        "default": "./dist/siwx-server.js"
+      },
+      "require": {
+        "types": "./dist/siwx-server.d.cts",
+        "default": "./dist/siwx-server.cjs"
+      }
     },
     "./siwx/server-next": {
-      "types": "./dist/siwx-server-next.d.ts",
-      "import": "./dist/siwx-server-next.js",
-      "require": "./dist/siwx-server-next.cjs"
+      "import": {
+        "types": "./dist/siwx-server-next.d.ts",
+        "default": "./dist/siwx-server-next.js"
+      },
+      "require": {
+        "types": "./dist/siwx-server-next.d.cts",
+        "default": "./dist/siwx-server-next.cjs"
+      }
     }
   },
   "publishConfig": {
@@ -206,43 +387,43 @@
     }
   ],
   "dependencies": {
-    "@radix-ui/react-dialog": "^1.3.1",
-    "@radix-ui/react-select": "^2.4.1",
-    "@tuwaio/nova-connect": "^0.17.0",
-    "@tuwaio/nova-core": "^0.17.0",
-    "@tuwaio/nova-icons": "^0.1.3",
-    "@tuwaio/nova-transactions": "^0.17.0",
-    "@tuwaio/orbit-core": "^0.6.2",
-    "@tuwaio/pulsar-core": "^0.12.5",
-    "@tuwaio/pulsar-react": "^0.8.0",
-    "@tuwaio/satellite-core": "^0.12.1",
-    "@tuwaio/satellite-react": "^0.10.5",
-    "@tuwaio/siwx-core": "^0.7.4",
-    "@tuwaio/siwx-react": "^0.6.7",
-    "@tuwaio/siwx-server": "^0.8.4",
-    "@web3icons/common": "^0.11.54",
-    "@web3icons/react": "^4.1.25",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-select": "^2.5.1",
+    "@tuwaio/nova-connect": "^1.0.0",
+    "@tuwaio/nova-core": "^1.0.0",
+    "@tuwaio/nova-icons": "^1.0.0",
+    "@tuwaio/nova-transactions": "^1.0.0",
+    "@tuwaio/orbit-core": "^1.0.0",
+    "@tuwaio/pulsar-core": "^1.0.0",
+    "@tuwaio/pulsar-react": "^1.0.0",
+    "@tuwaio/satellite-core": "^1.0.0",
+    "@tuwaio/satellite-react": "^1.0.0",
+    "@tuwaio/siwx-core": "^1.0.0",
+    "@tuwaio/siwx-react": "^1.0.0",
+    "@tuwaio/siwx-server": "^1.0.0",
+    "@web3icons/common": "^0.11.57",
+    "@web3icons/react": "^4.1.28",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.23",
     "ethereum-blockies-base64": "^1.0.2",
-    "framer-motion": "14.14.0",
-    "immer": "^11.2.10",
+    "framer-motion": "15.0.3",
+    "immer": "^11.2.15",
     "react-toastify": "^11.2.0",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.3",
     "zustand": "^5.1.0"
   },
   "peerDependencies": {
-    "@heroicons/react": "2.x.x",
-    "@solana/kit": ">=8.2",
-    "@tuwaio/orbit-evm": ">=0.3",
-    "@tuwaio/orbit-solana": ">=0.4",
-    "@tuwaio/satellite-evm": ">=0.7",
-    "@tuwaio/satellite-solana": ">=0.7",
+    "@heroicons/react": "^2.0.14",
+    "@solana/kit": "^8.2.0",
+    "@tuwaio/orbit-evm": "^1.0.0",
+    "@tuwaio/orbit-solana": "^1.0.0",
+    "@tuwaio/satellite-evm": "^1.0.0",
+    "@tuwaio/satellite-solana": "^1.0.0",
     "@wagmi/core": "3.x.x",
     "@wallet-standard/react": "1.x.x",
     "react": ">=19.2.3",
     "react-dom": ">=19.2.3",
-    "viem": "2.x.x"
+    "viem": "^2.38.0"
   },
   "peerDependenciesMeta": {
     "@heroicons/react": {
@@ -275,17 +456,17 @@
   },
   "devDependencies": {
     "@heroicons/react": "^2.2.0",
-    "@solana/kit": "^8.6.0",
-    "@tuwaio/orbit-evm": "^0.5.0",
-    "@tuwaio/orbit-solana": "^0.8.0",
-    "@tuwaio/satellite-evm": "^0.12.0",
-    "@tuwaio/satellite-solana": "^0.12.0",
-    "@wagmi/core": "^3.6.9",
+    "@solana/kit": "^8.7.0",
+    "@tuwaio/orbit-evm": "^1.0.0",
+    "@tuwaio/orbit-solana": "^1.0.0",
+    "@tuwaio/satellite-evm": "^1.0.0",
+    "@tuwaio/satellite-solana": "^1.0.0",
+    "@wagmi/core": "^3.6.10",
     "@wallet-standard/react": "^1.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
-    "viem": "^2.58.0"
+    "viem": "^2.58.14"
   }
 }

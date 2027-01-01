@@ -10,8 +10,8 @@
 
 - **Core:** TypeScript 6.0.3 (pinned exactly in the root and every `packages/*` `package.json`), Node.js 20+, pnpm 12 (workspace).
 - **`@tuwaio/sdk`:** dependencies: the TUWA packages it re-exports (`@tuwaio/orbit-core`, `pulsar-core`, `pulsar-react`, `satellite-core`, `satellite-react`, `siwx-core`, `siwx-react`, `siwx-server`, `nova-core`, `nova-connect`, `nova-transactions`, `nova-icons`) and the peers they share (`zustand`, `immer`, `framer-motion`, `@radix-ui/react-dialog`, `@radix-ui/react-select`, `@web3icons/*`, `react-toastify`, `dayjs`, `clsx`, `tailwind-merge`, `ethereum-blockies-base64`). Peers: `react`, `react-dom`; optional peer `@heroicons/react`, only for `/nova-core/heroicons` (the classic look of Nova; Nova draws the pixel icons of `@tuwaio/nova-icons` by default); optional peers for `/nova-connect/evm` and `/nova-connect/solana`: `@tuwaio/orbit-evm`, `@tuwaio/orbit-solana`, `@tuwaio/satellite-evm`, `@tuwaio/satellite-solana`, `@wagmi/core`, `@wallet-standard/react`, `viem`, `@solana/kit` (also devDependencies, for the build and the tests).
-- **`@tuwaio/evm-sdk`:** dependencies `@tuwaio/orbit-evm`, `pulsar-evm`, `satellite-evm`, `siwx-evm`. Peers: `@tuwaio/sdk` (`>=` the version released together, never `workspace:` ranges, which `pnpm publish` turns into a caret range that a later 0.x minor of `@tuwaio/sdk` falls outside), `@tuwaio/satellite-core`, `@wagmi/core` (3.x), `viem` (2.x).
-- **`@tuwaio/solana-sdk`:** dependencies `@tuwaio/orbit-solana`, `pulsar-solana`, `satellite-solana`, `siwx-solana`. Peers: `@tuwaio/sdk`, `@tuwaio/satellite-core`, `@solana/kit` (>=8.2) and the `@wallet-standard` packages its dependencies import (`app`, `base`, `features`, `react`, `ui`, `ui-registry`).
+- **`@tuwaio/evm-sdk`:** dependencies `@tuwaio/orbit-evm`, `pulsar-evm`, `satellite-evm`, `siwx-evm`. Peers: `@tuwaio/sdk` (`>=` the version released together, never `workspace:` ranges, which `pnpm publish` turns into a caret range that a later 0.x minor of `@tuwaio/sdk` falls outside), `@tuwaio/satellite-core`, `@wagmi/core` (3.x), `viem` (2.x, from 2.38).
+- **`@tuwaio/solana-sdk`:** dependencies `@tuwaio/orbit-solana`, `pulsar-solana`, `satellite-solana`, `siwx-solana`. Peers: `@tuwaio/sdk`, `@tuwaio/satellite-core`, `@solana/kit` (`^8.2.0`) and the `@wallet-standard` packages its dependencies import (`app`, `base`, `features`, `react`, `ui`, `ui-registry`).
 - **Testing:** `vitest` v5 (per package, `pnpm test`). No DOM library.
 - **Frameworks:** `apps/docs`: Next.js 16, Nextra 4, Tailwind CSS v4, `@tuwaio/docs-ui`, Pagefind.
 - **Docs generation:** the page script in `apps/docs/package-pages/`.
@@ -55,6 +55,7 @@ sdk/
 - **Types:** Strict TypeScript. **NO `any`**. Usage of `ts-expect-error` must be justified.
 - **Re-export files:** one subpath per file, `export * from '<package entry>'` (or a named list when two `export *` would clash, as in `satellite.ts`). No JSDoc on them; a `//` comment only where a re-export carries a side effect (`nova-connect*.ts`).
 - **Comments:** a re-export file has none, except as above. The scripts explain what they read and write.
+- **What 1.x keeps:** since 1.0 a name of the references keeps its meaning until 2.0, and an entry point its path. The SDK passes on every export of the packages, those marked `@internal` there too: these are no promise of the SDK either, as its READMEs say.
 - **Package READMEs** (`packages/*/README.md`) are both the npm page and the docs page:
   - Use **absolute URLs** for all links, including the LICENSE link and anchors.
   - Do **not** hand-write lists of exports or signatures; the re-export packages list their subpaths with reference links instead.

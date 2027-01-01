@@ -17,13 +17,13 @@
 
 TUWA 按阶段构建，每个阶段都建立在之前的阶段之上：
 
-| 阶段                       | 项目                                                                                                                         | 作用                                      |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| **1 — 核心认证与底层原语** | [SIWX](https://siwx.docs.tuwa.io/)、[Orbit Utils](https://orbit.docs.tuwa.io/)                                               | CAIP-122 身份认证与多链原语               |
-| **2 — 状态机与连接层**     | [Satellite Connect](https://satellite.docs.tuwa.io/)、[Pulsar](https://pulsar.docs.tuwa.io/)                                 | 钱包连接状态与交易追踪                    |
-| **3 — 服务端与状态同步**   | [Quasar](https://docs.tuwa.io/quasar)（Cloud 或自部署的 Community 版），配合 [Quasar Client](https://payments.docs.tuwa.io/) | 服务端交易追踪、历史记录与 Webhook        |
-| **4 — 用户界面组件**       | [Nova UI Kit](https://stories.tuwa.io/)                                                                                      | React 设计系统与组件                      |
-| **5 — SDK 统一集成层**     | **`@tuwaio/sdk`**、**`@tuwaio/evm-sdk`**、**`@tuwaio/solana-sdk`**                                                           | 一次安装即可获得第 1、2、4 阶段的客户端包 |
+| 阶段                       | 项目                                                                                                                              | 作用                                      |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| **1 — 核心认证与底层原语** | [SIWX](https://siwx.docs.tuwa.io/)、[Orbit Utils](https://orbit.docs.tuwa.io/)                                                    | CAIP-122 身份认证与多链原语               |
+| **2 — 状态机与连接层**     | [Satellite Connect](https://satellite.docs.tuwa.io/)、[Pulsar](https://pulsar.docs.tuwa.io/)                                      | 钱包连接状态与交易追踪                    |
+| **3 — 服务端与状态同步**   | [TUWA Quasar](https://docs.tuwa.io/quasar)（Cloud 或自部署的 Community 版），配合 [Quasar Client](https://payments.docs.tuwa.io/) | 服务端交易追踪、历史记录与 Webhook        |
+| **4 — 用户界面组件**       | [Nova UI Kit](https://stories.tuwa.io/)                                                                                           | React 设计系统与组件                      |
+| **5 — SDK 统一集成层**     | **`@tuwaio/sdk`**、**`@tuwaio/evm-sdk`**、**`@tuwaio/solana-sdk`**                                                                | 一次安装即可获得第 1、2、4 阶段的客户端包 |
 
 第 5 阶段的包不包含自己的逻辑：每个子路径都是某个 TUWA 包的一个入口，其参考文档位于对应项目的站点上。SDK 决定哪些版本的 TUWA 包可以协同工作，并为每个包提供唯一的导入路径。
 
@@ -39,11 +39,11 @@ TUWA 按阶段构建，每个阶段都建立在之前的阶段之上：
 
 ## 🧩 软件包 [#-packages]
 
-| 软件包                                       | 层级 | 提供的功能                                                                        | 对等依赖                                                                                     |
-| -------------------------------------------- | ---- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [`@tuwaio/sdk`](/packages/sdk)               | L8   | 通过子路径提供 Orbit、Pulsar、Satellite Connect、SIWX 与 Nova UI Kit；Nova 样式表 | `react`, `react-dom` (>=19.2.3)                                                              |
-| [`@tuwaio/evm-sdk`](/packages/evm-sdk)       | L9   | Orbit、Satellite Connect、Pulsar、SIWX 与 Nova Connect 的 EVM 包                  | `@tuwaio/sdk` ≥ 0.7, `@tuwaio/satellite-core` ≥ 0.7, `@wagmi/core` 3.x, `viem` 2.x           |
-| [`@tuwaio/solana-sdk`](/packages/solana-sdk) | L9   | Orbit、Satellite Connect、Pulsar、SIWX 与 Nova Connect 的 Solana 包               | `@tuwaio/sdk` ≥ 0.7, `@tuwaio/satellite-core` ≥ 0.7, `@solana/kit` ≥ 8.2, Wallet Standard 包 |
+| 软件包                                       | 层级 | 提供的功能                                                                        | 对等依赖                                                                                         |
+| -------------------------------------------- | ---- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [`@tuwaio/sdk`](/packages/sdk)               | L8   | 通过子路径提供 Orbit、Pulsar、Satellite Connect、SIWX 与 Nova UI Kit；Nova 样式表 | `react`, `react-dom` (>=19.2.3)                                                                  |
+| [`@tuwaio/evm-sdk`](/packages/evm-sdk)       | L9   | Orbit、Satellite Connect、Pulsar、SIWX 与 Nova Connect 的 EVM 包                  | `@tuwaio/sdk` ≥ 0.7, `@tuwaio/satellite-core` ≥ 0.7, `@wagmi/core` 3.x, `viem` 2.x ≥ 2.38        |
+| [`@tuwaio/solana-sdk`](/packages/solana-sdk) | L9   | Orbit、Satellite Connect、Pulsar、SIWX 与 Nova Connect 的 Solana 包               | `@tuwaio/sdk` ≥ 0.7, `@tuwaio/satellite-core` ≥ 0.7, `@solana/kit` 8.x ≥ 8.2, Wallet Standard 包 |
 
 `@tuwaio/sdk`、`@tuwaio/evm-sdk` 与 `@tuwaio/solana-sdk` 的页面列出各自的子路径，并附有指向每个被重导出包参考文档的链接。
 

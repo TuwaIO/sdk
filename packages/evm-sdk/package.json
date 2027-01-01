@@ -6,36 +6,83 @@
   "license": "Apache-2.0",
   "description": "L9 EVM add-on of the TUWA SDK: re-exports the EVM packages of Orbit Utils, SIWX, Satellite Connect, Pulsar and Nova Connect under subpaths.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "./dist/nova-connect.js",
+    "./dist/nova-connect.cjs"
+  ],
   "exports": {
     "./orbit": {
-      "types": "./dist/orbit.d.ts",
-      "import": "./dist/orbit.js",
-      "require": "./dist/orbit.cjs"
+      "import": {
+        "types": "./dist/orbit.d.ts",
+        "default": "./dist/orbit.js"
+      },
+      "require": {
+        "types": "./dist/orbit.d.cts",
+        "default": "./dist/orbit.cjs"
+      }
     },
     "./pulsar": {
-      "types": "./dist/pulsar.d.ts",
-      "import": "./dist/pulsar.js",
-      "require": "./dist/pulsar.cjs"
+      "import": {
+        "types": "./dist/pulsar.d.ts",
+        "default": "./dist/pulsar.js"
+      },
+      "require": {
+        "types": "./dist/pulsar.d.cts",
+        "default": "./dist/pulsar.cjs"
+      }
     },
     "./pulsar-safe": {
-      "types": "./dist/pulsar-safe.d.ts",
-      "import": "./dist/pulsar-safe.js",
-      "require": "./dist/pulsar-safe.cjs"
+      "import": {
+        "types": "./dist/pulsar-safe.d.ts",
+        "default": "./dist/pulsar-safe.js"
+      },
+      "require": {
+        "types": "./dist/pulsar-safe.d.cts",
+        "default": "./dist/pulsar-safe.cjs"
+      }
     },
     "./satellite": {
-      "types": "./dist/satellite.d.ts",
-      "import": "./dist/satellite.js",
-      "require": "./dist/satellite.cjs"
+      "import": {
+        "types": "./dist/satellite.d.ts",
+        "default": "./dist/satellite.js"
+      },
+      "require": {
+        "types": "./dist/satellite.d.cts",
+        "default": "./dist/satellite.cjs"
+      }
+    },
+    "./satellite/react": {
+      "import": {
+        "types": "./dist/satellite-react.d.ts",
+        "default": "./dist/satellite-react.js"
+      },
+      "require": {
+        "types": "./dist/satellite-react.d.cts",
+        "default": "./dist/satellite-react.cjs"
+      }
     },
     "./nova-connect": {
-      "types": "./dist/nova-connect.d.ts",
-      "import": "./dist/nova-connect.js",
-      "require": "./dist/nova-connect.cjs"
+      "import": {
+        "types": "./dist/nova-connect.d.ts",
+        "default": "./dist/nova-connect.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect.d.cts",
+        "default": "./dist/nova-connect.cjs"
+      }
     },
     "./siwx": {
-      "types": "./dist/siwx.d.ts",
-      "import": "./dist/siwx.js",
-      "require": "./dist/siwx.cjs"
+      "import": {
+        "types": "./dist/siwx.d.ts",
+        "default": "./dist/siwx.js"
+      },
+      "require": {
+        "types": "./dist/siwx.d.cts",
+        "default": "./dist/siwx.cjs"
+      }
     }
   },
   "publishConfig": {
@@ -88,23 +135,23 @@
     }
   ],
   "dependencies": {
-    "@tuwaio/orbit-evm": "^0.5.0",
-    "@tuwaio/pulsar-evm": "^0.13.5",
-    "@tuwaio/satellite-evm": "^0.12.0",
-    "@tuwaio/siwx-evm": "^0.5.6"
+    "@tuwaio/orbit-evm": "^1.0.0",
+    "@tuwaio/pulsar-evm": "^1.0.0",
+    "@tuwaio/satellite-evm": "^1.0.0",
+    "@tuwaio/siwx-evm": "^1.0.0"
   },
   "peerDependencies": {
-    "@tuwaio/satellite-core": ">=0.7",
-    "@tuwaio/sdk": ">=0.7",
+    "@tuwaio/satellite-core": "^1.0.0",
+    "@tuwaio/sdk": "^1.0.0",
     "@wagmi/core": "3.x.x",
-    "viem": "2.x.x"
+    "viem": "^2.38.0"
   },
   "devDependencies": {
-    "@tuwaio/satellite-core": "^0.12.1",
+    "@tuwaio/satellite-core": "^1.0.0",
     "@tuwaio/sdk": "workspace:^",
-    "@wagmi/core": "^3.6.9",
+    "@wagmi/core": "^3.6.10",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
-    "viem": "^2.58.0"
+    "viem": "^2.58.14"
   }
 }

@@ -6,31 +6,83 @@
   "license": "Apache-2.0",
   "description": "L9 Solana add-on of the TUWA SDK: re-exports the Solana packages of Orbit Utils, SIWX, Satellite Connect, Pulsar and Nova Connect under subpaths.",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "./dist/nova-connect.js",
+    "./dist/nova-connect.cjs"
+  ],
   "exports": {
     "./orbit": {
-      "types": "./dist/orbit.d.ts",
-      "import": "./dist/orbit.js",
-      "require": "./dist/orbit.cjs"
+      "import": {
+        "types": "./dist/orbit.d.ts",
+        "default": "./dist/orbit.js"
+      },
+      "require": {
+        "types": "./dist/orbit.d.cts",
+        "default": "./dist/orbit.cjs"
+      }
+    },
+    "./orbit/signer": {
+      "import": {
+        "types": "./dist/orbit-signer.d.ts",
+        "default": "./dist/orbit-signer.js"
+      },
+      "require": {
+        "types": "./dist/orbit-signer.d.cts",
+        "default": "./dist/orbit-signer.cjs"
+      }
     },
     "./pulsar": {
-      "types": "./dist/pulsar.d.ts",
-      "import": "./dist/pulsar.js",
-      "require": "./dist/pulsar.cjs"
+      "import": {
+        "types": "./dist/pulsar.d.ts",
+        "default": "./dist/pulsar.js"
+      },
+      "require": {
+        "types": "./dist/pulsar.d.cts",
+        "default": "./dist/pulsar.cjs"
+      }
     },
     "./satellite": {
-      "types": "./dist/satellite.d.ts",
-      "import": "./dist/satellite.js",
-      "require": "./dist/satellite.cjs"
+      "import": {
+        "types": "./dist/satellite.d.ts",
+        "default": "./dist/satellite.js"
+      },
+      "require": {
+        "types": "./dist/satellite.d.cts",
+        "default": "./dist/satellite.cjs"
+      }
+    },
+    "./satellite/react": {
+      "import": {
+        "types": "./dist/satellite-react.d.ts",
+        "default": "./dist/satellite-react.js"
+      },
+      "require": {
+        "types": "./dist/satellite-react.d.cts",
+        "default": "./dist/satellite-react.cjs"
+      }
     },
     "./nova-connect": {
-      "types": "./dist/nova-connect.d.ts",
-      "import": "./dist/nova-connect.js",
-      "require": "./dist/nova-connect.cjs"
+      "import": {
+        "types": "./dist/nova-connect.d.ts",
+        "default": "./dist/nova-connect.js"
+      },
+      "require": {
+        "types": "./dist/nova-connect.d.cts",
+        "default": "./dist/nova-connect.cjs"
+      }
     },
     "./siwx": {
-      "types": "./dist/siwx.d.ts",
-      "import": "./dist/siwx.js",
-      "require": "./dist/siwx.cjs"
+      "import": {
+        "types": "./dist/siwx.d.ts",
+        "default": "./dist/siwx.js"
+      },
+      "require": {
+        "types": "./dist/siwx.d.cts",
+        "default": "./dist/siwx.cjs"
+      }
     }
   },
   "publishConfig": {
@@ -81,25 +133,25 @@
     }
   ],
   "dependencies": {
-    "@tuwaio/orbit-solana": "^0.8.0",
-    "@tuwaio/pulsar-solana": "^0.12.0",
-    "@tuwaio/satellite-solana": "^0.12.0",
-    "@tuwaio/siwx-solana": "^0.7.4"
+    "@tuwaio/orbit-solana": "^1.0.0",
+    "@tuwaio/pulsar-solana": "^1.0.0",
+    "@tuwaio/satellite-solana": "^1.0.0",
+    "@tuwaio/siwx-solana": "^1.0.0"
   },
   "peerDependencies": {
-    "@tuwaio/sdk": ">=0.7",
-    "@tuwaio/satellite-core": ">=0.7",
-    "@wallet-standard/app": "1.1.x",
+    "@tuwaio/sdk": "^1.0.0",
+    "@tuwaio/satellite-core": "^1.0.0",
+    "@wallet-standard/app": "1.x.x",
     "@wallet-standard/base": "1.1.x",
     "@wallet-standard/features": "1.1.x",
     "@wallet-standard/react": "1.x.x",
     "@wallet-standard/ui": "1.x.x",
-    "@wallet-standard/ui-registry": "1.x.x",
-    "@solana/kit": ">=8.2"
+    "@wallet-standard/ui-registry": "^1.1.0",
+    "@solana/kit": "^8.2.0"
   },
   "devDependencies": {
-    "@solana/kit": "^8.6.0",
-    "@tuwaio/satellite-core": "^0.12.1",
+    "@solana/kit": "^8.7.0",
+    "@tuwaio/satellite-core": "^1.0.0",
     "@tuwaio/sdk": "workspace:^",
     "@wallet-standard/app": "^1.1.1",
     "@wallet-standard/base": "^1.1.1",

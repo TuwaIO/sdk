@@ -12,21 +12,22 @@ if (!fs.existsSync(distStylesDir)) {
   fs.mkdirSync(distStylesDir, { recursive: true });
 }
 
-function resolvePackageCss(pkgName) {
+function resolvePackageFile(pkgName, ...segments) {
   const possiblePaths = [
-    path.resolve(packageRoot, 'node_modules', pkgName, 'dist', 'index.css'),
-    path.resolve(packageRoot, '..', '..', 'node_modules', pkgName, 'dist', 'index.css'),
+    path.resolve(packageRoot, 'node_modules', pkgName, ...segments),
+    path.resolve(packageRoot, '..', '..', 'node_modules', pkgName, ...segments),
   ];
   for (const p of possiblePaths) {
     if (fs.existsSync(p)) return p;
   }
-  console.warn(`[bundle-styles] Warning: CSS for ${pkgName} not found at paths:`, possiblePaths);
+  console.warn(`[bundle-styles] Warning: file for ${pkgName} not found at paths:`, possiblePaths);
   return null;
 }
 
-const coreCssPath = resolvePackageCss('@tuwaio/nova-core');
-const txCssPath = resolvePackageCss('@tuwaio/nova-transactions');
-const connectCssPath = resolvePackageCss('@tuwaio/nova-connect');
+const coreCssPath = resolvePackageFile('@tuwaio/nova-core', 'dist', 'index.css');
+const txCssPath = resolvePackageFile('@tuwaio/nova-transactions', 'dist', 'index.css');
+const connectCssPath = resolvePackageFile('@tuwaio/nova-connect', 'dist', 'index.css');
+const iconsMotionCssPath = resolvePackageFile('@tuwaio/nova-icons', 'motion.css');
 
 const coreCss = coreCssPath ? fs.readFileSync(coreCssPath, 'utf8') : '';
 const txCss = txCssPath ? fs.readFileSync(txCssPath, 'utf8') : '';
@@ -35,6 +36,16 @@ const connectCss = connectCssPath ? fs.readFileSync(connectCssPath, 'utf8') : ''
 fs.writeFileSync(path.resolve(distStylesDir, 'nova-core.css'), coreCss);
 fs.writeFileSync(path.resolve(distStylesDir, 'nova-transactions.css'), txCss);
 fs.writeFileSync(path.resolve(distStylesDir, 'nova-connect.css'), connectCss);
+
+// Copy the standalone motion stylesheet of `@tuwaio/nova-icons` so consumers can import `@tuwaio/sdk/nova-icons/motion.css`
+// without loading the rest of Nova Core styles.
+const distIconsDir = path.resolve(packageRoot, 'dist', 'nova-icons');
+if (!fs.existsSync(distIconsDir)) {
+  fs.mkdirSync(distIconsDir, { recursive: true });
+}
+if (iconsMotionCssPath) {
+  fs.copyFileSync(iconsMotionCssPath, path.resolve(distIconsDir, 'motion.css'));
+}
 
 const allCss = [
   '/* TUWA Nova Core Styles */',
