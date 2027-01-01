@@ -23,15 +23,19 @@ pnpm add @tuwaio/sdk @tuwaio/solana-sdk @solana/kit react react-dom
 
 pnpm (8 and later), npm (7 and later) and Bun also install the Wallet Standard peers of `@tuwaio/solana-sdk` (`@wallet-standard/app`, `base`, `features`, `react`, `ui` and `ui-registry`); with Yarn, add them to the command.
 
-Peer dependencies: `@tuwaio/sdk` (>=0.6, the same release line), `@solana/kit` (>=8.2), the Wallet Standard packages (1.x) and `@tuwaio/satellite-core` (>=0.7, a dependency of `@tuwaio/sdk`).
+Peer dependencies: `@tuwaio/sdk` (^1.0.0, the same release line), `@solana/kit` (8.x, from 8.2), the Wallet Standard packages (1.x) and `@tuwaio/satellite-core` (^1.0.0, a dependency of `@tuwaio/sdk`).
 
-| Import path                       | Re-exports                                            | Reference                                                                                    |
-| --------------------------------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `@tuwaio/solana-sdk/orbit`        | `@tuwaio/orbit-solana`                                | [orbit.docs.tuwa.io](https://orbit.docs.tuwa.io/packages/orbit-solana)                       |
-| `@tuwaio/solana-sdk/satellite`    | `@tuwaio/satellite-solana`                            | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-solana)           |
-| `@tuwaio/solana-sdk/pulsar`       | `@tuwaio/pulsar-solana`                               | [pulsar.docs.tuwa.io](https://pulsar.docs.tuwa.io/packages/pulsar-solana)                    |
-| `@tuwaio/solana-sdk/siwx`         | `@tuwaio/siwx-solana`                                 | [siwx.docs.tuwa.io](https://siwx.docs.tuwa.io/packages/siwx-solana)                          |
-| `@tuwaio/solana-sdk/nova-connect` | `@tuwaio/nova-connect/solana` (through `@tuwaio/sdk`) | [Storybook](https://stories.tuwa.io/?path=/docs/packages-nova-connect-solana-overview--docs) |
+| Import path                          | Re-exports                                                                 | Reference                                                                                    |
+| ------------------------------------ | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `@tuwaio/solana-sdk/orbit`           | `@tuwaio/orbit-solana`                                                     | [orbit.docs.tuwa.io](https://orbit.docs.tuwa.io/packages/orbit-solana)                       |
+| `@tuwaio/solana-sdk/orbit/signer`    | `@tuwaio/orbit-solana/signer` (message signer without Wallet Standard)     | [orbit.docs.tuwa.io](https://orbit.docs.tuwa.io/packages/orbit-solana)                       |
+| `@tuwaio/solana-sdk/satellite`       | `@tuwaio/satellite-solana`                                                 | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-solana)           |
+| `@tuwaio/solana-sdk/satellite/react` | `@tuwaio/satellite-react/solana` (headless watcher, through `@tuwaio/sdk`) | [satellite.docs.tuwa.io](https://satellite.docs.tuwa.io/packages/satellite-react/solana)     |
+| `@tuwaio/solana-sdk/pulsar`          | `@tuwaio/pulsar-solana`                                                    | [pulsar.docs.tuwa.io](https://pulsar.docs.tuwa.io/packages/pulsar-solana)                    |
+| `@tuwaio/solana-sdk/siwx`            | `@tuwaio/siwx-solana`                                                      | [siwx.docs.tuwa.io](https://siwx.docs.tuwa.io/packages/siwx-solana)                          |
+| `@tuwaio/solana-sdk/nova-connect`    | `@tuwaio/nova-connect/solana` (through `@tuwaio/sdk`)                      | [Storybook](https://stories.tuwa.io/?path=/docs/packages-nova-connect-solana-overview--docs) |
+
+The references list the public exports of Orbit, SIWX, Satellite and Pulsar. An export of theirs that is not listed there is internal to the TUWA packages and can change in a minor version.
 
 ---
 
@@ -65,7 +69,7 @@ export function Providers({ children }: { children: ReactNode }) {
 }
 ```
 
-The public `api.*.solana.com` endpoints are rate-limited; pass your own RPC URLs in production. The complete app, with EVM, Nova Transactions, SIWX and Quasar, is the **[Full-Stack React guide](https://docs.tuwa.io/guides/full-stack-react)**.
+The public `api.*.solana.com` endpoints are rate-limited; pass your own RPC URLs in production. The complete app, with EVM, Nova Transactions, SIWX and TUWA Quasar, is the **[Full-Stack React guide](https://docs.tuwa.io/guides/full-stack-react)**.
 
 ---
 
@@ -75,7 +79,7 @@ The public `api.*.solana.com` endpoints are rate-limited; pass your own RPC URLs
 
 ## 🌐 External Services
 
-`@tuwaio/solana-sdk` sends no requests itself. The re-exported packages contact your `rpcUrls` (or the public endpoint of the cluster) for balances and signature tracking, and `sns-api.bonfida.com` and `image-api.bonfida.com` for SNS names and avatars; wallets are reached through the Wallet Standard. Each package page lists the hosts: [satellite-solana](https://satellite.docs.tuwa.io/packages/satellite-solana), [pulsar-solana](https://pulsar.docs.tuwa.io/packages/pulsar-solana), [orbit-solana](https://orbit.docs.tuwa.io/packages/orbit-solana), [siwx-solana](https://siwx.docs.tuwa.io/packages/siwx-solana).
+`@tuwaio/solana-sdk` sends no requests itself. The re-exported packages contact your `rpcUrls` (or the public endpoint of the cluster) for balances and signature tracking, and, only with `snsName` and `snsAvatar` of `satelliteSolanaAdapter`, `sns-api.bonfida.com` and `image-api.bonfida.com` for SNS names and pictures (by default a name is the address and an avatar an identicon drawn locally); wallets are reached through the Wallet Standard. Each package page lists the hosts: [satellite-solana](https://satellite.docs.tuwa.io/packages/satellite-solana), [pulsar-solana](https://pulsar.docs.tuwa.io/packages/pulsar-solana), [orbit-solana](https://orbit.docs.tuwa.io/packages/orbit-solana), [siwx-solana](https://siwx.docs.tuwa.io/packages/siwx-solana).
 
 ---
 

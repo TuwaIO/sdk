@@ -5,7 +5,15 @@ import pkg from './package.json';
 export default defineConfig([
   {
     format: ['cjs', 'esm'],
-    entry: ['./src/orbit.ts', './src/pulsar.ts', './src/satellite.ts', './src/nova-connect.ts', './src/siwx.ts'],
+    entry: [
+      './src/orbit.ts',
+      './src/orbit-signer.ts',
+      './src/pulsar.ts',
+      './src/satellite.ts',
+      './src/satellite-react.ts',
+      './src/nova-connect.ts',
+      './src/siwx.ts',
+    ],
     sourcemap: false,
     splitting: true,
     treeshake: true,
